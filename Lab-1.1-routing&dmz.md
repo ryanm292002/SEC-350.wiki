@@ -39,7 +39,7 @@ commit
 save
 
 
- rsyslog -
+#  rsyslog 
 
 on log server:
 - sudo yum install rsyslog
