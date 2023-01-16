@@ -9,16 +9,16 @@ VYOS:
 
 commands:
 
-configure'
-set system host-name fw-nameofdevices'
-commit'
-save'
-'exit'  #exits out of configure mode (like conf-t in cisco)'
-show interfaces'
-'delete interfaces ethernet eth1 address dhcp'
-set interfaces ethernet eth0 description SEC350-WAN'
-set protocols static route 0.0.0.0/0 next-hop 10.0.17.2 #sets default gateway '
+configure <br>
+set system host-name fw-nameofdevices <br>
+commit <br>
+save <br>
+'exit'  #exits out of configure mode (like conf-t in cisco) <br>
+show interfaces <br>
+'delete interfaces ethernet eth1 address dhcp <br>
+set interfaces ethernet eth0 description SEC350-WAN <br> 
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2 #sets default gateway <br>
 
-set system name-server 'address'' 
+set system name-server 'address' 
 
  
