@@ -5,7 +5,7 @@
 hostname: sudo hostnamectl set-hostname 'hostname'
 
 
-VYOS:
+# VYOS:
 
 commands:
 
