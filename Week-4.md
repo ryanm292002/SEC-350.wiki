@@ -1,5 +1,5 @@
 
-wazuh pw: 2314e4CXWNdJG4SG.yJi+1wW7Ch8x0S.
+wazuh pw: 2314e4CXWNdJG4SG.yJi+1wW7Ch8xOS.
 
 # Vyos 
 
