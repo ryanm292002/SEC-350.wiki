@@ -1,4 +1,4 @@
-# links
+# Links
 ## How to configure netplan on ubuntu
 - https://vitux.com/how-to-configure-networking-with-netplan-on-ubuntu/
 
@@ -9,7 +9,7 @@ https://support.microsoft.com/en-us/windows/create-a-local-user-or-administrator
 https://support.vyos.io/en/kb/articles/set-change-the-password-of-a-user
 
 
-# commands
+# Commands
 ## Vyos remove syslog host
 - `delete system syslog host ‘172.16.50.5’`
 
