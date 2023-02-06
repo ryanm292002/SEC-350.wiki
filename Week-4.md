@@ -1,6 +1,6 @@
 # Vyos 
 
-create new zone policy in vyos (be in config)
+create new zone policy in vyos (be in config) <br>
 ![image](https://user-images.githubusercontent.com/71150667/217014601-e2f5fa6f-1830-498e-99ab-34db9fc8b527.png)
 
 create new firewalls (wan to dmz and dmz to wan)
