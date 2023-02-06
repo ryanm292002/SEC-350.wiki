@@ -8,3 +8,7 @@ create new firewalls (wan to dmz and dmz to wan)
 
 assign firewalls to zones
 ![image](https://user-images.githubusercontent.com/71150667/217015221-25093726-b5b8-48bb-9faa-7a32034db8bf.png)
+
+create firewall rule commands
+![image](https://user-images.githubusercontent.com/71150667/217020318-c89233ad-e9a8-450b-9f12-a4c845366754.png)
+
