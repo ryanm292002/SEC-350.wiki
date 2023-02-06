@@ -1,3 +1,6 @@
+
+wazuh pw: 2314e4CXWNdJG4SG.yJi+1wW7Ch8x0S
+
 # Vyos 
 
 create new zone policy in vyos (be in config) <br>
