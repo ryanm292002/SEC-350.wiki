@@ -15,3 +15,6 @@ assign firewalls to zones
 create firewall rule commands
 ![image](https://user-images.githubusercontent.com/71150667/217020318-c89233ad-e9a8-450b-9f12-a4c845366754.png)
 
+firewall rule comamnds with subnet and rule 1 allows connections back
+![image](https://user-images.githubusercontent.com/71150667/218288466-331dd097-5f63-472e-9b9a-ed042f60b566.png)
+
