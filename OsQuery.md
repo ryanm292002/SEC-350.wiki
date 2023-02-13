@@ -39,6 +39,7 @@ OsQueryi usage: <br>
 
 # Using OsQuery with Wazuh:
 https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html <br>
+https://unixcop.com/osquery-integration-with-wazuh/ <br>
 
  **Put this custom config into /etc/osquery/osquery.conf** <br>
 `{` <br>
