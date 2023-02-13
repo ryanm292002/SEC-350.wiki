@@ -25,6 +25,7 @@ In order to control the osquery: <br>
 `osqueryctl start osqueryd` <br>
 `osqueryctl stop osqueryd` <br>
 `osqueryctl restart osqueryd` <br>
+`osqueryctl status osqueryd` <br>
 
 <br> osqueryi = standalone mode, osqueryd = actual service
 
