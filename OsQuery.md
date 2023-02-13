@@ -62,7 +62,7 @@ https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html <b
         `"interval": 1800,` <br>
         `"description": "Free RAM is under 10%."` <br>
         `}` <br>
-    `},`
+    `},` <br>
     `"packs": {` <br>
         `"osquery-monitoring": "/opt/osquery/share/osquery/packs/osquery-monitoring.conf",` <br>
         `"incident-response": "/opt/osquery/share/osquery/packs/incident-response.conf",` <br>
