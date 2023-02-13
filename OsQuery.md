@@ -76,6 +76,8 @@ https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html
 `}` <br>
 
 
-
+Enable and start osqueryd <br>
+`systemctl enable osqueryd` <br>
+`systemctl start osqueryd` <br>
 
 
