@@ -14,6 +14,8 @@ Installs osquery yum repo <br>
 This command actually installs OsQuery <br>
 4. `dnf --enablerepo osquery-s3-rpm-repo install osquery -y`
 
+
+# Using OsQuery:
 3 major components of osquery: <br>
 osqueryctl – This is an osquery helper script <br>
 osqueryd – is an osquery daemon for scheduling queries and recording the changes in OS <br>
@@ -23,4 +25,11 @@ In order to control the osquery: <br>
 `osqueryctl start osqueryd` <br>
 `osqueryctl stop osqueryd` <br>
 `osqueryctl restart osqueryd` <br>
+
+<br> osqueryi = standalone mode, osqueryd = actual service
+
+in order for service to work have to make this directory: <br>
+`cp /usr/share/osquery/osquery.example.conf /etc/osquery/osquery.conf`
+
+
 
