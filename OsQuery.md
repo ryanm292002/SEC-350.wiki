@@ -15,12 +15,12 @@ This command actually installs OsQuery <br>
 4. `dnf --enablerepo osquery-s3-rpm-repo install osquery -y`
 
 3 major components of osquery: <br>
-osqueryctl – This is an osquery helper script
-osqueryd – is an osquery daemon for scheduling queries and recording the changes in OS
-osqueryi – is an osquery interactive shell. 
+osqueryctl – This is an osquery helper script <br>
+osqueryd – is an osquery daemon for scheduling queries and recording the changes in OS <br>
+osqueryi – is an osquery interactive shell. <br>
 
 In order to control the osquery: <br>
-`osqueryctl start osqueryd`
-`osqueryctl stop osqueryd`
-`osqueryctl restart osqueryd`
+`osqueryctl start osqueryd` <br>
+`osqueryctl stop osqueryd` <br>
+`osqueryctl restart osqueryd` <br>
 
