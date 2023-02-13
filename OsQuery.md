@@ -46,7 +46,7 @@ https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html <b
         `"config_plugin": "filesystem",` <br>
         `"logger_plugin": "filesystem",` <br>
         `"utc": "true"` <br>
-    `},` <br>
+    `},` 
 
     `"schedule": {` <br>
         `"system_info": {` <br>
