@@ -47,8 +47,7 @@ https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html <b
         `"logger_plugin": "filesystem",` <br>
         `"utc": "true"` <br>
     `},` 
-
-    `"schedule": {` <br>
+    `"schedule": {` 
         `"system_info": {` <br>
         `"query": "SELECT hostname, cpu_brand, physical_memory FROM system_info;",` <br>
         `"interval": 3600`  <br>
