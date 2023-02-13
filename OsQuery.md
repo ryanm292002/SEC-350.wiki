@@ -80,4 +80,5 @@ https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html <b
 `systemctl enable osqueryd` <br>
 `systemctl start osqueryd` <br>
 
+**In /var/ossec/etc/ossec.conf**: change the osquery wodle from disabled to not disabled (yes to no)
 
