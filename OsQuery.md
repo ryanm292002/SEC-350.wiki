@@ -33,7 +33,7 @@ in order for service to work have to make this directory: <br>
 `cp /usr/share/osquery/osquery.example.conf /etc/osquery/osquery.conf`
 
 
-OsQueryi usage:
+OsQueryi usage: <br>
 ![image](https://user-images.githubusercontent.com/71150667/218512406-f61de931-a14e-4e50-ba85-f548623da090.png)
 
 
