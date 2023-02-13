@@ -37,7 +37,7 @@ OsQueryi usage: <br>
 ![image](https://user-images.githubusercontent.com/71150667/218512406-f61de931-a14e-4e50-ba85-f548623da090.png)
 
 
-# Using OsQueryi (shell) with Wazuh:
+# Using OsQuery with Wazuh:
 https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html
 
 
