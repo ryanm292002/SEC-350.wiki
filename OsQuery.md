@@ -8,7 +8,7 @@ Adds the yum repository <br>
 
 2. `dnf config-manager --add-repo https://pkg.osquery.io/rpm/osquery-s3-rpm.repo`
 
-Installs osquery yum repo <br>
+checks for osquery yum repo <br>
 3. `dnf repolist | grep osquery`
 
 This command actually installs OsQuery <br>
