@@ -41,39 +41,39 @@ OsQueryi usage: <br>
 https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html
 
 - Put this custom config into /etc/osquery/osquery.conf <br>
-`{`
-    `"options": {`
-        `"config_plugin": "filesystem",`
-        `"logger_plugin": "filesystem",`
-        `"utc": "true"`
-    `},`
+`{` <br>
+    `"options": {` <br>
+        `"config_plugin": "filesystem",` <br>
+        `"logger_plugin": "filesystem",` <br>
+        `"utc": "true"` <br>
+    `},` <br>
 
-    `"schedule": {`
-        `"system_info": {`
-        `"query": "SELECT hostname, cpu_brand, physical_memory FROM system_info;",`
-        `"interval": 3600`
-        `},`
-        `"high_load_average": {`
-        `"query": "SELECT period, average, '70%' AS 'threshold' FROM load_average WHERE period = '15m' AND average > '0.7';",`
-        `"interval": 900,`
-        `"description": "Report if load charge is over 70 percent."`
-        `},`
-        `"low_free_memory": {`
-        `"query": "SELECT memory_total, memory_free, CAST(memory_free AS real) / memory_total AS memory_free_perc, '10%' AS threshold FROM memory_info WHERE memory_free_perc < 0.1;",`
-        `"interval": 1800,`
-        `"description": "Free RAM is under 10%."`
-        `}`
-    `},`
+    `"schedule": {` <br>
+        `"system_info": {` <br>
+        `"query": "SELECT hostname, cpu_brand, physical_memory FROM system_info;",` <br>
+        `"interval": 3600`  <br>
+        `},` <br>
+        `"high_load_average": {` <br>
+        `"query": "SELECT period, average, '70%' AS 'threshold' FROM load_average WHERE period = '15m' AND average > '0.7';",` <br>
+        `"interval": 900,` <br>
+        `"description": "Report if load charge is over 70 percent."` <br>
+        `},` <br>
+        `"low_free_memory": {` <br>
+        `"query": "SELECT memory_total, memory_free, CAST(memory_free AS real) / memory_total AS memory_free_perc, '10%' AS threshold FROM memory_info <br>WHERE memory_free_perc < 0.1;",`<br>
+        `"interval": 1800,` <br>
+        `"description": "Free RAM is under 10%."` <br>
+        `}` <br>
+    `},` <br>
 
-    `"packs": {`
-        `"osquery-monitoring": "/opt/osquery/share/osquery/packs/osquery-monitoring.conf",`
-        `"incident-response": "/opt/osquery/share/osquery/packs/incident-response.conf",`
-        `"it-compliance": "/opt/osquery/share/osquery/packs/it-compliance.conf",`
-        `"vuln-management": "/opt/osquery/share/osquery/packs/vuln-management.conf",`
-        `"hardware-monitoring": "/opt/osquery/share/osquery/packs/hardware-monitoring.conf",`
-        `"ossec-rootkit": "/opt/osquery/share/osquery/packs/ossec-rootkit.conf"`
-    `}`
-`}`
+    `"packs": {` <br>
+        `"osquery-monitoring": "/opt/osquery/share/osquery/packs/osquery-monitoring.conf",` <br>
+        `"incident-response": "/opt/osquery/share/osquery/packs/incident-response.conf",` <br>
+        `"it-compliance": "/opt/osquery/share/osquery/packs/it-compliance.conf",` <br>
+        `"vuln-management": "/opt/osquery/share/osquery/packs/vuln-management.conf",` <br>
+        `"hardware-monitoring": "/opt/osquery/share/osquery/packs/hardware-monitoring.conf",` <br>
+        `"ossec-rootkit": "/opt/osquery/share/osquery/packs/ossec-rootkit.conf"` <br>
+    `}` <br>
+`}` <br>
 
 
 
