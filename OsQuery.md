@@ -38,9 +38,9 @@ OsQueryi usage: <br>
 
 
 # Using OsQuery with Wazuh:
-https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html
+https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html <br>
 
-- Put this custom config into /etc/osquery/osquery.conf <br>
+ **Put this custom config into /etc/osquery/osquery.conf** <br>
 `{` <br>
     `"options": {` <br>
         `"config_plugin": "filesystem",` <br>
@@ -76,7 +76,7 @@ https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html
 `}` <br>
 
 
-Enable and start osqueryd <br>
+**Enable and start osqueryd <br>**
 `systemctl enable osqueryd` <br>
 `systemctl start osqueryd` <br>
 
