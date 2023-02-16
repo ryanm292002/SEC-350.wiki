@@ -9,6 +9,8 @@
 
 - Simple php webshell to install on webserver to execute commands such as cat /etc/passwd or ifconfig :  <br> https://gist.github.com/joswr1ght/22f40787de19d80d110b37fb79ac3985
 
+- Since the webserver is setup as an agent in wazuh, a notification will pop up in wazuh that shows cat /etc/passwd was ran on the webshell
+
 
 
 
