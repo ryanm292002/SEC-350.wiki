@@ -73,8 +73,8 @@ https://unixcop.com/osquery-integration-with-wazuh/ <br>
 
 
 **Enable and start osqueryd <br>**
-`systemctl enable osqueryd` <br>
-`systemctl start osqueryd` <br>
+`osqueryctl enable osqueryd` <br>
+`osqueryctl start osqueryd` <br>
 
 **In /var/ossec/etc/ossec.conf**: add the osquery wodle/ change if ones already there
 ![image](https://user-images.githubusercontent.com/71150667/218524560-7461aa14-5da3-4eed-9ed3-93daf3ee79c6.png) <br>
