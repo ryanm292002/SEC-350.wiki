@@ -1,3 +1,7 @@
+# Installing OsQuery on Ubuntu 
+https://www.starwindsoftware.com/blog/how-to-install-and-use-osquery-on-ubuntu-and-linux-mint
+
+
 # Installing OsQuery on Rocky Linux 8 through yum repository
 
 link used : https://kifarunix.com/install-osquery-on-rocky-linux-8/
