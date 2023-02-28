@@ -60,7 +60,8 @@ OsQueryi usage: <br>
 https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html <br>
 https://unixcop.com/osquery-integration-with-wazuh/ <br>
 
- **Put this custom config into /etc/osquery/osquery.conf** <br>
+- Enable osquery in wazuh gui manager. Settings > modules > turn osquery on
+ **Put this custom config into agents.conf in the linux/proper agent group in wazuh** <br>
 `{` <br>
     `"options": {` <br>
         `"config_plugin": "filesystem",` <br>
