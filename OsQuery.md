@@ -1,5 +1,23 @@
+Configuration tasks
+1. Install Osquery
+2. Configure osqueryd
+3. Configure osquery on wazuh
+
+
+
 # Installing OsQuery on Ubuntu 
 https://www.starwindsoftware.com/blog/how-to-install-and-use-osquery-on-ubuntu-and-linux-mint
+
+1. `sudo apt-get update -y`
+2. `export OSQUERY_KEY=1484120AC4E9F8A1A577AEEE97A80C63C9D8B80B`
+3. `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys $OSQUERY_KEY`
+4. `sudo add-apt-repository 'deb [arch=amd64] https://pkg.osquery.io/deb deb main'`
+5. `sudo apt-get update -y`
+6. `sudo apt-get install osquery`
+
+`sudo osqueryctl start osqueryd`
+` sudo osqueryctl status osqueryd`
+
 
 
 # Installing OsQuery on Rocky Linux 8 through yum repository
