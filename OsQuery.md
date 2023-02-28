@@ -1,3 +1,6 @@
+![image](https://user-images.githubusercontent.com/71150667/221742549-41131a2d-044c-4a79-95f2-be473c228845.png)
+
+
 Configuration tasks
 1. Install Osquery
 2. Configure osqueryd
