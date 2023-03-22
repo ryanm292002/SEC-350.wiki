@@ -16,6 +16,7 @@ DELETE dmz static route from rw01  (on wan):
 <br> - inbound interface is WAN interface
 <br> - Translation address/port is web01
 
+on fw01:
 <br> `configure`
 <br> `show nat source`
 <br> `set nat destination rule 10 description "HTTP->WEB01"`
@@ -27,10 +28,35 @@ DELETE dmz static route from rw01  (on wan):
 <br> `commit`
 <br> `save`
 
+Test by entering fw wan interface in browser or curl, should see webserver
+
+`curl http://10.0.17.129`
 
 
+## Adjusting ssh 
+
+onfw01:
+`set service ssh listen-address 172.16.150.2`
+<br> `del service ssh listen-address 0.0.0.0`
+
+ssh wan to jump:
+`set nat destination rule 20 destination port 22`
+<br> `set nat destination rule 20 inbound-interface eth0`
+<br> `set nat destination rule 20 protocol tcp`
+<br> `set nat destination rule 20 translation address 172.16.50.4`
+<br> `set nat destination rule 20 translation port 22`
+<br> `set nat destination rule 20 description WAN->JUMP`
+
+ssh WAN-to-DMZ:
+<br> `set firewall name WAN-to-DMZ rule 20 action 'accept'`
+<br> `set firewall name WAN-to-DMZ rule 20 description 'Allow SSH from WAN to DMZ'`
+<br> `set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'`
+<br> `set firewall name WAN-to-DMZ rule 20 destination port 22`
+<br> `set firewall name WAN-to-DMZ rule 20 protocol 'tcp'`
 
 
+## Jumpbox setup
+- A jumpbox is a system that exposes services such as SSH, RDP or VPN on a network. Its mostly found within a DMZ network. It is commonly used to provide secure access to a private network from a public network, such as the Internet. It involves the use of a single, secure machine to access multiple, otherwise unsecured machines. Jumpbox is an important tool for cyber security and can help protect a system from malicious access.
 
 
 
