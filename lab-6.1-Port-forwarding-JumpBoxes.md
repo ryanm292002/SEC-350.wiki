@@ -116,6 +116,5 @@ moved keys to folder called: `/home/ryan/keys/jump-ryan.pub`
 
 
 
-Add wazuh agent
-
 # reflection
+This lab wasnt relatively too bad. The part I had most trouble with was the passwordless ssh from rw to jump. The important thing is setting the proper permissions for key and using useradd instead of adduser for jump users. 
