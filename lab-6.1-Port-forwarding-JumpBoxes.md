@@ -40,7 +40,7 @@ onfw01:
 <br> `del service ssh listen-address 0.0.0.0`
 
 ssh wan to jump:
-`set nat destination rule 20 destination port 22`
+<br> `set nat destination rule 20 destination port 22`
 <br> `set nat destination rule 20 inbound-interface eth0`
 <br> `set nat destination rule 20 protocol tcp`
 <br> `set nat destination rule 20 translation address 172.16.50.4`
