@@ -36,7 +36,7 @@ Test by entering fw wan interface in browser or curl, should see webserver
 ## Adjusting ssh 
 
 onfw01:
-`set service ssh listen-address 172.16.150.2`
+<br> `set service ssh listen-address 172.16.150.2`
 <br> `del service ssh listen-address 0.0.0.0`
 
 ssh wan to jump:
@@ -58,6 +58,29 @@ ssh WAN-to-DMZ:
 ## Jumpbox setup
 - A jumpbox is a system that exposes services such as SSH, RDP or VPN on a network. Its mostly found within a DMZ network. It is commonly used to provide secure access to a private network from a public network, such as the Internet. It involves the use of a single, secure machine to access multiple, otherwise unsecured machines. Jumpbox is an important tool for cyber security and can help protect a system from malicious access.
 
+netplan network setup:
+`ls /etc/netplan`
+`sudo cat /etc/netplan/00-installer-config.yaml`
+`sudo nano /etc/netplan/00-installer-config.yaml`
+  `change text inside nano to...`
+  `network:`
+    `version: 2`
+    `renderer: networkd`
+    `ethernets:`
+       `ens160:`
+          `dhcp4: false`
+          `addresses: [172.16.50.4/29]`
+          `gateway4: 172.16.50.2`
+          `nameservers: `
+            `addresses: [172.16.200.11]`
+
+`(save exit)`
+
+`sudo netplan apply`
+`sudo passwd champuser`
+`ip a`
+`ping -c1 172.16.50.2`
+`curl 172.16.50.3`
 
 
 # reflection
