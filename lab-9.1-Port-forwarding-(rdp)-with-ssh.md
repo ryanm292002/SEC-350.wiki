@@ -1,4 +1,4 @@
-Goal: ssh from travler into jump box then ssh forwards RDP to 
+Goal: ssh from travler into jump box then ssh forwards RDP to mgmt02
 
 1. Enable rdp on target host (mgmt02) 
 
