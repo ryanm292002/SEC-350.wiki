@@ -81,7 +81,7 @@ PrivateKey = (hidden)
 Address = 192.168.0.20/24
 
 [Peer]
-PublicKey = 
+PublicKey = piir0lD3Pvp5/IBh63MNmjO2AmsWQivvOoqj/9i7RRE=
 AllowedIPs = 192.168.0.10/32
 Endpoint = 10.0.17.129:33333
 
