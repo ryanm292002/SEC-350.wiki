@@ -9,6 +9,30 @@ Joey Taubert's advice helped me setup the VPN <br>
 (https://www.wireguard.com/install/)
 
 
+## Firewall additions (both edge and fw-mgmt):
+
+EDGE
+
+NAT <br>
+`set nat destination rule 33 destination port 33333` <br>
+`set nat destination rule 33 inbound-interface eth0` <br>
+`set nat destination rule 33 protocol udp` <br>
+`set nat destination rule 33 translation address 172.16.50.4` <br>
+`set nat destination rule 33 translation port 33333`
+
+WAN-to-DMZ <br>
+set firewall name WAN-to-DMZ rule 33 action accept
+set firewall name WAN-to-DMZ rule 33 desctiption "Allow 33333/udp"
+set firewall name WAN-to-DMZ rule 33 destination address 172.16.50.4
+set firewall name WAN-to-DMZ rule 33 destination port 33333
+set firewall name WAN-to-DMZ rule 33 protocol udp
+
+fw-mgmt
+(change LAN-to-MGMT)
+![image](https://user-images.githubusercontent.com/71150667/229826797-846cf934-1319-4827-9409-61a96034602e.png)
+
+
+
 ## Wire guard Server setup: <br>
 - I set my server up on jump-ryan (172.16.50.4)
 
@@ -75,16 +99,20 @@ save: `wg-quick save wg0`
 
 2. Open wireguard client, create new empty tunnel
 
-3. Right click on your vpn, edit tunnel, add following configuration:
-[Interface]
-PrivateKey = (hidden)
+3. Right click on your vpn, edit tunnel, add following configuration: <br>
+[Interface] <br>
+PrivateKey = (hidden) <br>
 Address = 192.168.0.20/24
 
-[Peer]
-PublicKey = piir0lD3Pvp5/IBh63MNmjO2AmsWQivvOoqj/9i7RRE=
-AllowedIPs = 192.168.0.10/32
+[Peer] <br>
+PublicKey = piir0lD3Pvp5/IBh63MNmjO2AmsWQivvOoqj/9i7RRE= <br>
+AllowedIPs = 192.168.0.10/32 <br>
 Endpoint = 10.0.17.129:33333
 
+
+
+
+At this point in the project. The vpn tunnel works, on Traveler (192.168.0.20) I can ping 192.168.0.10. It also shows that a hand shake is done between two devices. What I cant figure out is the RDP to mgmt02 from traveler through the vpn. I must have some setting off, or rules that are overriding that is preventing me from rdping.
 
 
 
