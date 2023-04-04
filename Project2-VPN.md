@@ -92,6 +92,8 @@ save: `wg-quick save wg0`
 
 ## Client setup
 
+setup on traveler-ryan (10.0.17.29)
+
 1. download client
 
 [Link
