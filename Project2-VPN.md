@@ -25,21 +25,65 @@ Joey Taubert's advice helped me setup the VPN <br>
 
 4. Make/ edit config file (/etc/wireguard/wg0.conf)
 
+`[Interface]` <br>
+`Address = 192.168.0.10/24` <br>
+`SaveConfig = true` <br>
+`PreUp = iptables -t nat -A PREROUTING -p tcp -d 192.168.0.10 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389` <br>
+`PreUp = iptables -t nat -A POSTROUTING -o ens160 -j MASQUERADE` <br>
+`PostDown = iptables -t nat -D POSTROUTING -o ens160 -j MASQUERADE` <br>
+`PostDown = iptables -t nat -D PREROUTING -p tcp -d 192.168.0.10 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389` <br>
+`ListenPort = 33333` <br>
+`PrivateKey = [Hidden]`
+
+`[Peer] ` <br>
+`Publickey =  J+tPQSJp8MHAFI+1mUGr4OLyuN2+64xMffSxQnSzo3c=` <br>
+`AllowedIPs = 192.168.0.20/32`
+
+5. Allow routing through tunnel <br>
+`nano /etc/sysctl.conf` <br>
+Uncomment `#net.ipv4.ip_forward=1`
+
+7. Change permissions
+
+`chmod 600 privkey-srv ` <br>
+`chmod 600 wg0.conf` <br>
+`chmod 644 pubkey-srv`
+
+8. Start the vpn
+
+`systemctl start wg-quick@wg0` <br>
+`systemctl enable wg-quick@wg0` <br>
+`systemctl status wg-quick@wg0`
+
+save: `wg-quick save wg0`
+
+9. Check the vpn is up
+
+`wg`
+
+10. Set pubkey to ip of client
+
+`wg set wg0 peer J+tPQSJp8MHAFI+1mUGr4OLyuN2+64xMffSxQnSzo3c= allowed-ips 192.168.0.20`
+
+
+## Client setup
+
+1. download client
+
+[Link
+](https://www.wireguard.com/install/)
+
+2. Open wireguard client, create new empty tunnel
+
+3. Right click on your vpn, edit tunnel, add following configuration:
 [Interface]
-Address = 192.168.0.10/24
-SaveConfig = true
-PreUp = iptables -t nat -A PREROUTING -p tcp -d 192.168.0.10 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389
-PreUp = iptables -t nat -A POSTROUTING -o ens160 -j MASQUERADE
-PostDown = iptables -t nat -D POSTROUTING -o ens160 -j MASQUERADE
-PostDown = iptables -t nat -D PREROUTING -p tcp -d 192.168.0.10 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389
-ListenPort = 33333
-PrivateKey = [Hidden]
+PrivateKey = (hidden)
+Address = 192.168.0.20/24
 
-[Peer] 
-Publickey =  J+tPQSJp8MHAFI+1mUGr4OLyuN2+64xMffSxQnSzo3c=
-Preup
-
-
+[Peer]
+PublicKey = 
+AllowedIPs = 192.168.0.10/32
+Endpoint = 10.0.17.129:33333
 
 
 
