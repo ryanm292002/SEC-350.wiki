@@ -2,10 +2,10 @@
 Demo Video: [Wireguard demo](https://drive.google.com/file/d/1qobwQqiaLMGqzgNe51pBLEwnQasJ2jPS/view?usp=sharing)
 
 ## links/help:
-https://www.youtube.com/watch?v=ZMqUyu53PbA 
-https://www.youtube.com/watch?v=u8w6jIdU39s
-https://superuser.com/questions/1720226/why-cant-i-rdp-into-my-devices-behind-my-router-with-my-wireguard-tunnel-up
-Joey Taulbert's advice helped me setup the VPN
+https://www.youtube.com/watch?v=ZMqUyu53PbA <br>
+https://www.youtube.com/watch?v=u8w6jIdU39s <br>
+https://superuser.com/questions/1720226/why-cant-i-rdp-into-my-devices-behind-my-router-with-my-wireguard-tunnel-up <br>
+Joey Taubert's advice helped me setup the VPN <br>
 (https://www.wireguard.com/install/)
 
 
@@ -36,7 +36,7 @@ ListenPort = 33333
 PrivateKey = [Hidden]
 
 [Peer] 
-Publickey = 
+Publickey =  J+tPQSJp8MHAFI+1mUGr4OLyuN2+64xMffSxQnSzo3c=
 Preup
 
 
